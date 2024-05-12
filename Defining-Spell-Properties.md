@@ -13,7 +13,7 @@ This should result in the path looking like: `data/incompetent_core/spell_proper
 The spell properties file has multiple parameters that should be specified for the spell to be functional.
 
 ## Category
-Example 
+### Example 
 ```json
 "category": "mobility"
 ```
@@ -24,7 +24,7 @@ The category is an optional *string* field. If left unspecified it defaults to `
 - Currently serves no purpose
 
 ## Draw Time
-Example
+### Example
 ```json
 "draw_time": 10
 ```
@@ -34,7 +34,7 @@ Draw Time is an optional *integer* field. If left unspecified it defaults to 0
 - The value of `draw_time` is the amount of time, in ticks, that it takes to cast the spell.
 
 ## Mana Cost
-Example 
+### Example 
 ```json
 "mana_cost": 50.0
 ```
@@ -45,7 +45,7 @@ Mana Cost is an optional *double* field. If left unspecified it defaults to 0.0
 - The mana cost can be modified through a potion's properties.
 
 ## Catalyst
-Example
+### Example
 ```json
 "catalyst": {
   "count": 1,
@@ -59,3 +59,21 @@ Catalyst is an optional *ItemStack* field. If left unspecified it defaults to It
 - If the Catalyst has durability, it will be damaged.
 - If the Catalyst has the `unbreakable` component, it will not be consumed.
 - Else, it will be consumed and the spell will finish casting.
+
+## Class Type
+### Example
+```json
+"class_type": {
+  "id": "incompetent_core:test_class"
+}
+```
+OR
+```json
+"class_type": {
+  "tag": "#incompetent_core:class_type/can_cast_divine_death_blast"
+}
+```
+Class Type is an optional ClassType field. If left unspecified it defaults to `"incompetent_core:none"`
+
+### Uses
+- Specifies the Class Type the casting player has to be to cast the spell.
