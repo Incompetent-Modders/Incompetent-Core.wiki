@@ -120,7 +120,7 @@ The Spell Result parameter of a spell can contain a `"spell_result"` and/or `"fu
 
 Only one of each can be present.
 
-SpellResults are added by your mod to execute custom code. See ~~Spell Results~~
+SpellResults are added by your mod to execute custom code. See [Spell Results](https://github.com/Incompetent-Modders/Incompetent-Core/wiki/Spell-Results)
 
 ### Use
 - The Spell Result is executed upon a successful casting of your spell.
