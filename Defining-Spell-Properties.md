@@ -104,10 +104,8 @@ Species Type is an optional SpeciesType field. If left unspecified it defaults t
 ```json
 "results": {
   "spell_result": {
-    "type": "incompetent_core:add_effect",
-    "effect": "minecraft:speed",
-    "duration": 100,
-    "amplifier": 1
+    "type": "incompetent_core:raycast",
+    "function": "incompetent_core:divine_death_blast"
   }
 }
 ```
@@ -127,3 +125,34 @@ SpellResults are added by your mod to execute custom code. See ~~Spell Results~~
 ### Use
 - The Spell Result is executed upon a successful casting of your spell.
 - They can execute custom SpellResults or a `.mcfunction`
+
+# Finalised Spell
+## Example
+```json
+{
+  "category": "ranged",
+  "draw_time": 40,
+  "mana_cost": 50.0,
+  "class_type": {
+    "id": "incompetent_core:test_class"
+  },
+  "results": {
+    "spell_result": {
+      "type": "incompetent_core:raycast",
+      "function": "incompetent_core:divine_death_blast"
+    }
+  }
+}
+```
+## Properties
+- Category: Ranged
+- Draw Time: 40 ticks (2 seconds)
+- Mana Cost: 50
+- Required Class: "incompetent_core:test_class"
+- Required Species: Unspecified (Any)
+- Result: Raycast Result (performs a function at the location the player is looking at)
+### Function
+```mcfunction
+summon minecraft:tnt ~ ~ ~ {Fuse: 0}
+```
+Summons TNT that instantly explodes
