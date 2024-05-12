@@ -98,3 +98,32 @@ Species Type is an optional SpeciesType field. If left unspecified it defaults t
 ### Uses
 - Specifies the Species Type the casting player has to be to cast the spell.
 - If set to `"incompetent_core:human"`, any Species Type can cast the spell.
+
+## Spell Result
+### Example
+```json
+"results": {
+  "spell_result": {
+    "type": "incompetent_core:add_effect",
+    "effect": "minecraft:speed",
+    "duration": 100,
+    "amplifier": 1
+  }
+}
+```
+AND/OR
+```json
+"results": {
+  "function": "incompetent_core:test_spell_function"
+}
+```
+
+The Spell Result parameter of a spell can contain a `"spell_result"` and/or `"function"` parameter within `"results"`
+
+Only one of each can be present.
+
+SpellResults are added by your mod to execute custom code. See ~~Spell Results~~
+
+### Use
+- The Spell Result is executed upon a successful casting of your spell.
+- They can execute custom SpellResults or a `.mcfunction`
