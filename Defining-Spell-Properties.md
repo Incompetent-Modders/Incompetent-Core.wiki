@@ -19,7 +19,7 @@ Example
 ```
 The category is an optional *string* field. If left unspecified it defaults to `"utility"`
 
-### Uses:
+### Uses
 - Valid values: See [SpellCategory](https://github.com/Incompetent-Modders/Incompetent-Core/blob/main/src/main/java/com/incompetent_modders/incomp_core/api/json/spell/SpellCategory.java)
 - Currently serves no purpose
 
@@ -30,7 +30,7 @@ Example
 ```
 Draw Time is an optional *integer* field. If left unspecified it defaults to 0
 
-### Uses:
+### Uses
 - The value of `draw_time` is the amount of time, in ticks, that it takes to cast the spell.
 
 ## Mana Cost
@@ -40,7 +40,7 @@ Example
 ```
 Mana Cost is an optional *double* field. If left unspecified it defaults to 0.0
 
-### Uses:
+### Uses
 - The value of `mana_cost` is the amount of mana it takes, by default, to cast the spell.
 - The mana cost can be modified through a potion's properties.
 
@@ -51,3 +51,11 @@ Example
   "count": 1,
   "id": "minecraft:blaze_powder"
 }
+```
+Catalyst is an optional *ItemStack* field. If left unspecified it defaults to ItemStack.EMPTY
+
+### Uses
+- If the Catalyst itemstack is not empty, the spell will require the casting player to be holding the catalyst itemstack in their off-hand.
+- If the Catalyst has durability, it will be damaged.
+- If the Catalyst has the `unbreakable` component, it will not be consumed.
+- Else, it will be consumed and the spell will finish casting.
