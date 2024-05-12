@@ -1,0 +1,53 @@
+# Introduction
+Spell Properties are defined in a datapack. This allows for servers to alter spells however they please.
+
+## Location
+The location of the spell properties file is crucial. It should be located within the `spell_properties` folder under your mods data.
+
+Let's use `incompetent_core:divine_death_blast` as an example:
+- The file must be given the same name as the spell, e.g. `divine_death_blast.json`
+- The namespace must be the spells namespace, e.g. `incompetent_core`
+This should result in the path looking like: `data/incompetent_core/spell_properties/divine_death_blast.json`
+
+# Properties
+The spell properties file has multiple parameters that should be specified for the spell to be functional.
+
+## Category
+Example 
+```json
+"category": "mobility"
+```
+The category is an optional *string* field. If left unspecified it defaults to `"utility"`
+
+### Uses:
+- Valid values: See [SpellCategory](https://github.com/Incompetent-Modders/Incompetent-Core/blob/main/src/main/java/com/incompetent_modders/incomp_core/api/json/spell/SpellCategory.java)
+- Currently serves no purpose
+
+## Draw Time
+Example
+```json
+"draw_time": 10
+```
+Draw Time is an optional *integer* field. If left unspecified it defaults to 0
+
+### Uses:
+- The value of `draw_time` is the amount of time, in ticks, that it takes to cast the spell.
+
+## Mana Cost
+Example 
+```json
+"mana_cost": 50.0
+```
+Mana Cost is an optional *double* field. If left unspecified it defaults to 0.0
+
+### Uses:
+- The value of `mana_cost` is the amount of mana it takes, by default, to cast the spell.
+- The mana cost can be modified through a potion's properties.
+
+## Catalyst
+Example
+```json
+"catalyst": {
+  "count": 1,
+  "id": "minecraft:blaze_powder"
+}
