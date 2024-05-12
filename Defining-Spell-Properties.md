@@ -70,10 +70,31 @@ Catalyst is an optional *ItemStack* field. If left unspecified it defaults to It
 OR
 ```json
 "class_type": {
-  "tag": "#incompetent_core:class_type/can_cast_divine_death_blast"
+  "tag": "#incompetent_core:incompetent_core/class_type/can_cast_divine_death_blast"
 }
 ```
 Class Type is an optional ClassType field. If left unspecified it defaults to `"incompetent_core:none"`
 
 ### Uses
 - Specifies the Class Type the casting player has to be to cast the spell.
+- If set to `"incompetent_core:none"`, any Class Type can cast the spell.
+
+## Species Type
+### Example
+```json
+"species_type": {
+  "id": "incompetent_core:zombie"
+}
+```
+OR
+```json
+"species_type": {
+  "tag": "incompetent_core:incompetent_core/species_type/undead"
+}
+```
+
+Species Type is an optional SpeciesType field. If left unspecified it defaults to `"incompetent_core:human"`
+
+### Uses
+- Specifies the Species Type the casting player has to be to cast the spell.
+- If set to `"incompetent_core:human"`, any Species Type can cast the spell.
